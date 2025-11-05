@@ -1,0 +1,4 @@
+id,name,email,department,salary,hire_date,skills
+1,Alice Johnson,alice@example.com,Engineering,85000,2022-03-15,"[""JavaScript"",""Python"",""React""]"
+2,Bob Smith,bob@example.com,Marketing,72000,2021-07-22,"[""SEO"",""Content Marketing"",""Analytics""]"
+3,Carol Davis,carol@example.com,Sales,78000,2023-01-10,"[""Lead Generation"",""CRM"",""Negotiation""]"
